@@ -1,0 +1,13 @@
+# Copy this file to .github/dependabot.yml in each repository.
+# GitHub does not inherit Dependabot configuration from the .github repository.
+
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+    groups:
+      github-actions:
+        patterns:
+          - "*"

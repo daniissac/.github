@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
   - name: Security report
-    url: https://github.com/daniissac
+    url: https://github.com/daniissac/.github/blob/main/SECURITY.md
     about: Do not post vulnerabilities publicly; use private reporting when available.
